@@ -2,6 +2,15 @@
 
 Public file archive hosted on GitHub Pages.
 
+## One-time setup
+
+Enable GitHub Pages in the repository settings:
+
+1. Go to **Settings → Pages**
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**
+3. Choose branch **`main`** and folder **`/ (root)`**
+4. Save — the site will be live in 1–2 minutes
+
 ## Public URLs
 
 | File | URL |
@@ -15,7 +24,3 @@ Public file archive hosted on GitHub Pages.
 2. Commit and push to `main`.
 3. Add a link in `index.html` (optional).
 4. The file will be available at `https://venturalp.github.io/arquivos/pdfs/<filename>.pdf`.
-
-## GitHub Pages
-
-This repo deploys automatically via GitHub Actions on every push to `main`.
